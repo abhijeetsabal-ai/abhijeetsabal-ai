@@ -117,12 +117,16 @@ to process emails and simplify inbox management.
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhijeet_Sabal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhijeetsabal/)
+<p align="left">
+  <a href="https://www.linkedin.com/in/abhijeetsabal/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/abhijeetsabal-ai">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-abhijeetsabal--ai-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhijeetsabal-ai)
-
-Open to professional opportunities, learning
-and collaboration in AI and Automation.
+Open to professional opportunities, learning and collaboration in AI and Automation.
 
 
 ---
