@@ -117,10 +117,13 @@ to process emails and simplify inbox management.
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-abhijeetsabal--ai-181717?style=for-the-badge&logo=github)](https://github.com/abhijeetsabal-ai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhijeet_Sabal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhijeetsabal/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-abhijeetsabal--ai-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhijeetsabal-ai)
 
 Open to professional opportunities, learning
 and collaboration in AI and Automation.
+
 
 ---
 
